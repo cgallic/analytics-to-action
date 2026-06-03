@@ -1,0 +1,16 @@
+# analytics-to-action — fixture/dry-run path needs NOTHING (Python standard library only).
+#
+# The default runner, fixture collectors, notify, and dashboard all run on the
+# stdlib. There is nothing to install to try the tool.
+#
+# The packages below are OPTIONAL and only needed if YOU implement real
+# collectors against these sources. They are intentionally left commented so the
+# fixture path never pulls a vendor SDK. Uncomment the ones you actually use.
+#
+# google-analytics-data        # real Google Analytics 4 collector
+# google-api-python-client     # real Search Console collector
+# facebook-business            # real Meta/Facebook Ads collector
+# supabase                     # real leads-from-Supabase collector
+# scipy                        # only if you add a real statistical test; the
+#                              # repo ships a pure-python fallback and does not
+#                              # require scipy.

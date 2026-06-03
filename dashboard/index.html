@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>analytics-to-action — report dashboard</title>
+<style>
+  :root {
+    --bg: #0e1116;
+    --card: #161b22;
+    --border: #283039;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --green: #2ea043;
+    --amber: #d29922;
+    --red: #da3633;
+    --blue: #388bfd;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header {
+    padding: 24px 32px;
+    border-bottom: 1px solid var(--border);
+  }
+  h1 { margin: 0 0 4px; font-size: 20px; }
+  .meta { color: var(--muted); font-size: 13px; }
+  main { padding: 24px 32px; display: grid; gap: 24px; max-width: 1100px; margin: 0 auto; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .card h2 { margin: 0 0 12px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .ok { background: rgba(46,160,67,0.15); color: var(--green); }
+  .warn { background: rgba(210,153,34,0.15); color: var(--amber); }
+  .row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+  .row:last-child { border-bottom: none; }
+  ul { margin: 0; padding-left: 0; list-style: none; }
+  li { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+  li:last-child { border-bottom: none; }
+  .tag { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; margin-right: 6px; }
+  .tag.auto { background: rgba(46,160,67,0.15); color: var(--green); }
+  .tag.gated { background: rgba(218,54,51,0.15); color: var(--red); }
+  .sev-info { color: var(--blue); }
+  .sev-warning { color: var(--amber); }
+  .sev-alert { color: var(--red); }
+  .big { font-size: 30px; font-weight: 700; }
+  .stat-grid { display: flex; gap: 24px; }
+  .stat { flex: 1; }
+  .stat .label { color: var(--muted); font-size: 12px; text-transform: uppercase; }
+  .err { color: var(--amber); }
+  code { background: #0b0e13; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>analytics-to-action <span class="pill warn" id="mode">report</span></h1>
+  <div class="meta" id="meta">Loading report.json…</div>
+</header>
+<main id="main">
+  <div class="card"><div id="error" class="err"></div></div>
+</main>
+
+<script>
+async function load() {
+  // No build step. Reads the sibling examples/report.json.
+  let data;
+  try {
+    const res = await fetch("../examples/report.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    data = await res.json();
+  } catch (e) {
+    document.getElementById("error").textContent =
+      "Could not load ../examples/report.json (" + e.message +
+      "). Serve the repo root over http (e.g. `python -m http.server`) and open /dashboard/index.html.";
+    return;
+  }
+  render(data);
+}
+
+function el(tag, cls, html) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (html !== undefined) n.innerHTML = html;
+  return n;
+}
+
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function render(data) {
+  document.getElementById("mode").textContent = data.act && data.act.dry_run ? "dry-run" : "live";
+  const w = data.windows || {};
+  document.getElementById("meta").textContent =
+    "Generated " + (data.generated_at || "?") + " · window " + (w.current_start || "?") + " → " + (w.current_end || "?");
+
+  const main = document.getElementById("main");
+  main.innerHTML = "";
+
+  // Stats card
+  const auto = (data.decisions && data.decisions.auto) || [];
+  const gated = (data.decisions && data.decisions.gated) || [];
+  const signals = data.signals || [];
+  const stats = el("div", "card");
+  stats.appendChild(el("h2", null, "Summary"));
+  const sg = el("div", "stat-grid");
+  [["Signals", signals.length], ["AUTO queued", auto.length], ["GATED (approval)", gated.length]].forEach(([label, val]) => {
+    const s = el("div", "stat");
+    s.appendChild(el("div", "big", val));
+    s.appendChild(el("div", "label", label));
+    sg.appendChild(s);
+  });
+  stats.appendChild(sg);
+  main.appendChild(stats);
+
+  // Collect status grid
+  const collectCard = el("div", "card");
+  collectCard.appendChild(el("h2", null, "Collect status"));
+  const collect = data.collect || {};
+  Object.keys(collect).forEach(src => {
+    const v = collect[src] || {};
+    const row = el("div", "row");
+    row.appendChild(el("span", null, esc(src)));
+    const pill = el("span", "pill " + (v.ok ? "ok" : "warn"), v.ok ? "ok" : "warning");
+    row.appendChild(pill);
+    collectCard.appendChild(row);
+    if (v.warning) collectCard.appendChild(el("div", "err", esc(v.warning)));
+  });
+  main.appendChild(collectCard);
+
+  // Two-column: signals + queues
+  const grid = el("div", "grid");
+
+  // Signals
+  const sigCard = el("div", "card");
+  sigCard.appendChild(el("h2", null, "Signals (" + signals.length + ")"));
+  const sigList = el("ul");
+  if (!signals.length) sigList.appendChild(el("li", null, "No actionable signals."));
+  signals.forEach(s => {
+    sigList.appendChild(el("li", null,
+      '<span class="sev-' + esc(s.severity) + '">[' + esc(s.severity) + ']</span> <strong>' +
+      esc(s.source) + '</strong> · ' + esc(s.title)));
+  });
+  sigCard.appendChild(sigList);
+  grid.appendChild(sigCard);
+
+  // AUTO queue
+  const autoCard = el("div", "card");
+  autoCard.appendChild(el("h2", null, "AUTO queue — safe, auto-applied (" + auto.length + ")"));
+  const autoList = el("ul");
+  if (!auto.length) autoList.appendChild(el("li", null, "(none)"));
+  auto.forEach(a => {
+    autoList.appendChild(el("li", null, '<span class="tag auto">AUTO</span>' + esc(a.title)));
+  });
+  autoCard.appendChild(autoList);
+  grid.appendChild(autoCard);
+
+  // GATED queue
+  const gatedCard = el("div", "card");
+  gatedCard.appendChild(el("h2", null, "GATED queue — needs approval (" + gated.length + ")"));
+  const gatedList = el("ul");
+  if (!gated.length) gatedList.appendChild(el("li", null, "(none)"));
+  gated.forEach(a => {
+    gatedList.appendChild(el("li", null,
+      '<span class="tag gated">GATED</span><code>' + esc(a.kind) + '</code> ' + esc(a.title)));
+  });
+  gatedCard.appendChild(gatedList);
+  grid.appendChild(gatedCard);
+
+  main.appendChild(grid);
+
+  // Guardrails
+  const gr = data.guardrails || {};
+  const grCard = el("div", "card");
+  grCard.appendChild(el("h2", null, "Guardrails"));
+  const grList = el("ul");
+  Object.keys(gr).forEach(k => {
+    grList.appendChild(el("li", null, "<code>" + esc(k) + "</code>: " + esc(gr[k])));
+  });
+  grCard.appendChild(grList);
+  main.appendChild(grCard);
+}
+
+load();
+</script>
+</body>
+</html>

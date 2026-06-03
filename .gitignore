@@ -1,0 +1,32 @@
+# Secrets / environment
+.env
+.env.*
+*.pem
+*.key
+
+# Local guardrail overrides (keep guardrails.example.json tracked)
+guardrails.json
+
+# Data / runtime
+*.db
+*.sqlite
+*.sqlite3
+data/
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / dashboard tooling (none required, but ignore if added)
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

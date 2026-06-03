@@ -1,0 +1,53 @@
+{
+  "_comment": "DEMO DATA — invented Facebook/Meta Ads report for the fictional product 'PingDesk'. Example ad account id and campaign names are fictional. Not real ad data. Used to demonstrate scale (ROAS above threshold) and pause (ROAS below threshold) recommendations plus a spend-cap breach.",
+  "period_days": 7,
+  "account": {
+    "id": "act_000000000000000",
+    "name": "PingDesk Demo Ad Account",
+    "currency": "USD"
+  },
+  "summary": {
+    "spend": "910.00",
+    "spend_raw": 910.0,
+    "impressions": 142000,
+    "clicks": 3180,
+    "purchase_value": 1820.0
+  },
+  "campaigns": [
+    {
+      "campaign_name": "PingDesk - Prospecting - Broad",
+      "id": "1000000000000001",
+      "spend_raw": 420.0,
+      "revenue": 1680.0,
+      "roas": 4.0,
+      "clicks": 1490
+    },
+    {
+      "campaign_name": "PingDesk - Retargeting - Site Visitors",
+      "id": "1000000000000002",
+      "spend_raw": 310.0,
+      "revenue": 1085.0,
+      "roas": 3.5,
+      "clicks": 980
+    },
+    {
+      "campaign_name": "PingDesk - Cold - Interest Stack",
+      "id": "1000000000000003",
+      "spend_raw": 180.0,
+      "revenue": 126.0,
+      "roas": 0.7,
+      "clicks": 710
+    }
+  ],
+  "adsets": [],
+  "ads": [],
+  "daily_trend": [
+    {"date": "2026-01-08", "spend_raw": 118.0},
+    {"date": "2026-01-09", "spend_raw": 96.0},
+    {"date": "2026-01-10", "spend_raw": 141.0},
+    {"date": "2026-01-11", "spend_raw": 132.0},
+    {"date": "2026-01-12", "spend_raw": 109.0},
+    {"date": "2026-01-13", "spend_raw": 88.0},
+    {"date": "2026-01-14", "spend_raw": 126.0}
+  ]
+}

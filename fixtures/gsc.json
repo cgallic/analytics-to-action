@@ -1,0 +1,55 @@
+{
+  "_comment": "DEMO DATA — invented Google Search Console keyword opportunities for the fictional product 'PingDesk'. High-impression, improvable-position (5-20) queries. Not real search data.",
+  "opportunities": [
+    {
+      "query": "ai phone answering for small business",
+      "impressions": 3120,
+      "clicks": 84,
+      "position": "8.2"
+    },
+    {
+      "query": "virtual receptionist software comparison",
+      "impressions": 1980,
+      "clicks": 47,
+      "position": "11.6"
+    },
+    {
+      "query": "missed call text back automation",
+      "impressions": 1450,
+      "clicks": 39,
+      "position": "9.4"
+    },
+    {
+      "query": "after hours call answering service",
+      "impressions": 1110,
+      "clicks": 21,
+      "position": "14.1"
+    },
+    {
+      "query": "best business voicemail to text",
+      "impressions": 870,
+      "clicks": 18,
+      "position": "7.8"
+    },
+    {
+      "query": "how to never miss a customer call",
+      "impressions": 640,
+      "clicks": 12,
+      "position": "12.9"
+    },
+    {
+      "query": "small business phone automation tools",
+      "impressions": 520,
+      "clicks": 9,
+      "position": "10.3"
+    }
+  ],
+  "quick_wins": [
+    {
+      "query": "ai receptionist pricing",
+      "impressions": 410,
+      "clicks": 31,
+      "position": "6.1"
+    }
+  ]
+}

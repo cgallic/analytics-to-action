@@ -1,0 +1,802 @@
+{
+  "act": {
+    "auto": [
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\seo-backlog.jsonl",
+        "status": "appended",
+        "title": "Queue SEO content task: ai phone answering for small business"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\seo-backlog.jsonl",
+        "status": "appended",
+        "title": "Queue SEO content task: virtual receptionist software comparison"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\seo-backlog.jsonl",
+        "status": "appended",
+        "title": "Queue SEO content task: missed call text back automation"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\seo-backlog.jsonl",
+        "status": "appended",
+        "title": "Queue SEO content task: after hours call answering service"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\seo-backlog.jsonl",
+        "status": "appended",
+        "title": "Queue SEO content task: best business voicemail to text"
+      }
+    ],
+    "dry_run": false,
+    "gated": [
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Queue SEO content task: how to never miss a customer call"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Queue SEO content task: small business phone automation tools"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Queue SEO content task: ai receptionist pricing"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Ad spend cap exceeded"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Review ad recommendation (scale): PingDesk - Prospecting - Broad"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Review ad recommendation (scale): PingDesk - Retargeting - Site Visitors"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Review ad recommendation (pause): PingDesk - Cold - Interest Stack"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Traffic drop: active_users"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Traffic drop: sessions"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Traffic drop: page_views"
+      },
+      {
+        "path": "E:\\Dev2\\analytics-to-action\\examples\\action-queue.jsonl",
+        "status": "queued",
+        "title": "Lead volume drop"
+      }
+    ]
+  },
+  "collect": {
+    "facebook_ads": {
+      "ok": true,
+      "warning": null
+    },
+    "google_analytics": {
+      "ok": true,
+      "warning": null
+    },
+    "leads": {
+      "ok": true,
+      "warning": null
+    },
+    "search_console": {
+      "ok": true,
+      "warning": null
+    }
+  },
+  "decisions": {
+    "auto": [
+      {
+        "detail": "Reversible content task; auto-queued under the daily cap.",
+        "kind": "seo_task",
+        "mode": "AUTO",
+        "payload": {
+          "channel": "blog",
+          "topic": "ai phone answering for small business"
+        },
+        "signal": {
+          "detail": "Search demand with improvable position or CTR.",
+          "kind": "seo_opportunity",
+          "payload": {
+            "clicks": 84,
+            "impressions": 3120,
+            "position": "8.2",
+            "query": "ai phone answering for small business"
+          },
+          "severity": "info",
+          "source": "search_console",
+          "title": "Create SEO content for 'ai phone answering for small business'"
+        },
+        "source": "search_console",
+        "title": "Queue SEO content task: ai phone answering for small business"
+      },
+      {
+        "detail": "Reversible content task; auto-queued under the daily cap.",
+        "kind": "seo_task",
+        "mode": "AUTO",
+        "payload": {
+          "channel": "blog",
+          "topic": "virtual receptionist software comparison"
+        },
+        "signal": {
+          "detail": "Search demand with improvable position or CTR.",
+          "kind": "seo_opportunity",
+          "payload": {
+            "clicks": 47,
+            "impressions": 1980,
+            "position": "11.6",
+            "query": "virtual receptionist software comparison"
+          },
+          "severity": "info",
+          "source": "search_console",
+          "title": "Create SEO content for 'virtual receptionist software comparison'"
+        },
+        "source": "search_console",
+        "title": "Queue SEO content task: virtual receptionist software comparison"
+      },
+      {
+        "detail": "Reversible content task; auto-queued under the daily cap.",
+        "kind": "seo_task",
+        "mode": "AUTO",
+        "payload": {
+          "channel": "blog",
+          "topic": "missed call text back automation"
+        },
+        "signal": {
+          "detail": "Search demand with improvable position or CTR.",
+          "kind": "seo_opportunity",
+          "payload": {
+            "clicks": 39,
+            "impressions": 1450,
+            "position": "9.4",
+            "query": "missed call text back automation"
+          },
+          "severity": "info",
+          "source": "search_console",
+          "title": "Create SEO content for 'missed call text back automation'"
+        },
+        "source": "search_console",
+        "title": "Queue SEO content task: missed call text back automation"
+      },
+      {
+        "detail": "Reversible content task; auto-queued under the daily cap.",
+        "kind": "seo_task",
+        "mode": "AUTO",
+        "payload": {
+          "channel": "blog",
+          "topic": "after hours call answering service"
+        },
+        "signal": {
+          "detail": "Search demand with improvable position or CTR.",
+          "kind": "seo_opportunity",
+          "payload": {
+            "clicks": 21,
+            "impressions": 1110,
+            "position": "14.1",
+            "query": "after hours call answering service"
+          },
+          "severity": "info",
+          "source": "search_console",
+          "title": "Create SEO content for 'after hours call answering service'"
+        },
+        "source": "search_console",
+        "title": "Queue SEO content task: after hours call answering service"
+      },
+      {
+        "detail": "Reversible content task; auto-queued under the daily cap.",
+        "kind": "seo_task",
+        "mode": "AUTO",
+        "payload": {
+          "channel": "blog",
+          "topic": "best business voicemail to text"
+        },
+        "signal": {
+          "detail": "Search demand with improvable position or CTR.",
+          "kind": "seo_opportunity",
+          "payload": {
+            "clicks": 18,
+            "impressions": 870,
+            "position": "7.8",
+            "query": "best business voicemail to text"
+          },
+          "severity": "info",
+          "source": "search_console",
+          "title": "Create SEO content for 'best business voicemail to text'"
+        },
+        "source": "search_console",
+        "title": "Queue SEO content task: best business voicemail to text"
+      }
+    ],
+    "gated": [
+      {
+        "detail": "Auto-action cap reached; gated for review.",
+        "kind": "seo_task",
+        "mode": "GATED",
+        "payload": {
+          "channel": "blog",
+          "topic": "how to never miss a customer call"
+        },
+        "signal": {
+          "detail": "Search demand with improvable position or CTR.",
+          "kind": "seo_opportunity",
+          "payload": {
+            "clicks": 12,
+            "impressions": 640,
+            "position": "12.9",
+            "query": "how to never miss a customer call"
+          },
+          "severity": "info",
+          "source": "search_console",
+          "title": "Create SEO content for 'how to never miss a customer call'"
+        },
+        "source": "search_console",
+        "title": "Queue SEO content task: how to never miss a customer call"
+      },
+      {
+        "detail": "Auto-action cap reached; gated for review.",
+        "kind": "seo_task",
+        "mode": "GATED",
+        "payload": {
+          "channel": "blog",
+          "topic": "small business phone automation tools"
+        },
+        "signal": {
+          "detail": "Search demand with improvable position or CTR.",
+          "kind": "seo_opportunity",
+          "payload": {
+            "clicks": 9,
+            "impressions": 520,
+            "position": "10.3",
+            "query": "small business phone automation tools"
+          },
+          "severity": "info",
+          "source": "search_console",
+          "title": "Create SEO content for 'small business phone automation tools'"
+        },
+        "source": "search_console",
+        "title": "Queue SEO content task: small business phone automation tools"
+      },
+      {
+        "detail": "Auto-action cap reached; gated for review.",
+        "kind": "seo_task",
+        "mode": "GATED",
+        "payload": {
+          "channel": "blog",
+          "topic": "ai receptionist pricing"
+        },
+        "signal": {
+          "detail": "Search demand with improvable position or CTR.",
+          "kind": "seo_opportunity",
+          "payload": {
+            "clicks": 31,
+            "impressions": 410,
+            "position": "6.1",
+            "query": "ai receptionist pricing"
+          },
+          "severity": "info",
+          "source": "search_console",
+          "title": "Create SEO content for 'ai receptionist pricing'"
+        },
+        "source": "search_console",
+        "title": "Queue SEO content task: ai receptionist pricing"
+      },
+      {
+        "detail": "Daily ad spend exceeded max_daily_ad_spend $100.00 on 5 day(s).",
+        "kind": "ad_spend_guardrail",
+        "mode": "GATED",
+        "payload": {
+          "max_daily_ad_spend": 100.0,
+          "over_cap_days": [
+            118.0,
+            141.0,
+            132.0,
+            109.0,
+            126.0
+          ]
+        },
+        "signal": {
+          "detail": "Daily ad spend exceeded max_daily_ad_spend $100.00 on 5 day(s).",
+          "kind": "ad_spend_guardrail",
+          "payload": {
+            "max_daily_ad_spend": 100.0,
+            "over_cap_days": [
+              118.0,
+              141.0,
+              132.0,
+              109.0,
+              126.0
+            ]
+          },
+          "severity": "alert",
+          "source": "facebook_ads",
+          "title": "Ad spend cap exceeded"
+        },
+        "source": "facebook_ads",
+        "title": "Ad spend cap exceeded"
+      },
+      {
+        "detail": "Ad writes are disabled; this is a recommendation for human approval only.",
+        "kind": "ad_recommendation",
+        "mode": "GATED",
+        "payload": {
+          "item": {
+            "campaign_name": "PingDesk - Prospecting - Broad",
+            "clicks": 1490,
+            "id": "1000000000000001",
+            "revenue": 1680.0,
+            "roas": 4.0,
+            "spend_raw": 420.0
+          },
+          "recommendation": "scale",
+          "roas": 4.0
+        },
+        "signal": {
+          "detail": "ROAS 4.00 is above scale threshold 3.00.",
+          "kind": "ad_recommendation",
+          "payload": {
+            "item": {
+              "campaign_name": "PingDesk - Prospecting - Broad",
+              "clicks": 1490,
+              "id": "1000000000000001",
+              "revenue": 1680.0,
+              "roas": 4.0,
+              "spend_raw": 420.0
+            },
+            "recommendation": "scale",
+            "roas": 4.0
+          },
+          "severity": "warning",
+          "source": "facebook_ads",
+          "title": "Scale candidate: PingDesk - Prospecting - Broad"
+        },
+        "source": "facebook_ads",
+        "title": "Review ad recommendation (scale): PingDesk - Prospecting - Broad"
+      },
+      {
+        "detail": "Ad writes are disabled; this is a recommendation for human approval only.",
+        "kind": "ad_recommendation",
+        "mode": "GATED",
+        "payload": {
+          "item": {
+            "campaign_name": "PingDesk - Retargeting - Site Visitors",
+            "clicks": 980,
+            "id": "1000000000000002",
+            "revenue": 1085.0,
+            "roas": 3.5,
+            "spend_raw": 310.0
+          },
+          "recommendation": "scale",
+          "roas": 3.5
+        },
+        "signal": {
+          "detail": "ROAS 3.50 is above scale threshold 3.00.",
+          "kind": "ad_recommendation",
+          "payload": {
+            "item": {
+              "campaign_name": "PingDesk - Retargeting - Site Visitors",
+              "clicks": 980,
+              "id": "1000000000000002",
+              "revenue": 1085.0,
+              "roas": 3.5,
+              "spend_raw": 310.0
+            },
+            "recommendation": "scale",
+            "roas": 3.5
+          },
+          "severity": "warning",
+          "source": "facebook_ads",
+          "title": "Scale candidate: PingDesk - Retargeting - Site Visitors"
+        },
+        "source": "facebook_ads",
+        "title": "Review ad recommendation (scale): PingDesk - Retargeting - Site Visitors"
+      },
+      {
+        "detail": "Ad writes are disabled; this is a recommendation for human approval only.",
+        "kind": "ad_recommendation",
+        "mode": "GATED",
+        "payload": {
+          "item": {
+            "campaign_name": "PingDesk - Cold - Interest Stack",
+            "clicks": 710,
+            "id": "1000000000000003",
+            "revenue": 126.0,
+            "roas": 0.7,
+            "spend_raw": 180.0
+          },
+          "recommendation": "pause",
+          "roas": 0.7
+        },
+        "signal": {
+          "detail": "ROAS 0.70 is below pause threshold 1.00.",
+          "kind": "ad_recommendation",
+          "payload": {
+            "item": {
+              "campaign_name": "PingDesk - Cold - Interest Stack",
+              "clicks": 710,
+              "id": "1000000000000003",
+              "revenue": 126.0,
+              "roas": 0.7,
+              "spend_raw": 180.0
+            },
+            "recommendation": "pause",
+            "roas": 0.7
+          },
+          "severity": "warning",
+          "source": "facebook_ads",
+          "title": "Pause candidate: PingDesk - Cold - Interest Stack"
+        },
+        "source": "facebook_ads",
+        "title": "Review ad recommendation (pause): PingDesk - Cold - Interest Stack"
+      },
+      {
+        "detail": "active_users dropped 33.5% versus the prior window.",
+        "kind": "traffic_anomaly",
+        "mode": "GATED",
+        "payload": {
+          "current": 4120,
+          "drop_pct": 33.55,
+          "metric": "active_users",
+          "prior": 6200
+        },
+        "signal": {
+          "detail": "active_users dropped 33.5% versus the prior window.",
+          "kind": "traffic_anomaly",
+          "payload": {
+            "current": 4120,
+            "drop_pct": 33.55,
+            "metric": "active_users",
+            "prior": 6200
+          },
+          "severity": "alert",
+          "source": "google_analytics",
+          "title": "Traffic drop: active_users"
+        },
+        "source": "google_analytics",
+        "title": "Traffic drop: active_users"
+      },
+      {
+        "detail": "sessions dropped 31.1% versus the prior window.",
+        "kind": "traffic_anomaly",
+        "mode": "GATED",
+        "payload": {
+          "current": 5640,
+          "drop_pct": 31.14,
+          "metric": "sessions",
+          "prior": 8190
+        },
+        "signal": {
+          "detail": "sessions dropped 31.1% versus the prior window.",
+          "kind": "traffic_anomaly",
+          "payload": {
+            "current": 5640,
+            "drop_pct": 31.14,
+            "metric": "sessions",
+            "prior": 8190
+          },
+          "severity": "alert",
+          "source": "google_analytics",
+          "title": "Traffic drop: sessions"
+        },
+        "source": "google_analytics",
+        "title": "Traffic drop: sessions"
+      },
+      {
+        "detail": "page_views dropped 28.5% versus the prior window.",
+        "kind": "traffic_anomaly",
+        "mode": "GATED",
+        "payload": {
+          "current": 14380,
+          "drop_pct": 28.49,
+          "metric": "page_views",
+          "prior": 20110
+        },
+        "signal": {
+          "detail": "page_views dropped 28.5% versus the prior window.",
+          "kind": "traffic_anomaly",
+          "payload": {
+            "current": 14380,
+            "drop_pct": 28.49,
+            "metric": "page_views",
+            "prior": 20110
+          },
+          "severity": "alert",
+          "source": "google_analytics",
+          "title": "Traffic drop: page_views"
+        },
+        "source": "google_analytics",
+        "title": "Traffic drop: page_views"
+      },
+      {
+        "detail": "Leads dropped 48.9% versus the prior window.",
+        "kind": "lead_anomaly",
+        "mode": "GATED",
+        "payload": {
+          "current": 48,
+          "drop_pct": 48.94,
+          "prior": 94
+        },
+        "signal": {
+          "detail": "Leads dropped 48.9% versus the prior window.",
+          "kind": "lead_anomaly",
+          "payload": {
+            "current": 48,
+            "drop_pct": 48.94,
+            "prior": 94
+          },
+          "severity": "alert",
+          "source": "leads",
+          "title": "Lead volume drop"
+        },
+        "source": "leads",
+        "title": "Lead volume drop"
+      }
+    ]
+  },
+  "generated_at": "2026-06-03T01:16:53.470635",
+  "guardrails": {
+    "ad_pause_roas_below": 1.0,
+    "ad_scale_roas_above": 3.0,
+    "auto_execute_ad_changes": false,
+    "lead_drop_alert_pct": 25,
+    "max_auto_actions_per_day": 5,
+    "max_daily_ad_spend": 100,
+    "traffic_drop_alert_pct": 25
+  },
+  "signals": [
+    {
+      "detail": "Search demand with improvable position or CTR.",
+      "kind": "seo_opportunity",
+      "payload": {
+        "clicks": 84,
+        "impressions": 3120,
+        "position": "8.2",
+        "query": "ai phone answering for small business"
+      },
+      "severity": "info",
+      "source": "search_console",
+      "title": "Create SEO content for 'ai phone answering for small business'"
+    },
+    {
+      "detail": "Search demand with improvable position or CTR.",
+      "kind": "seo_opportunity",
+      "payload": {
+        "clicks": 47,
+        "impressions": 1980,
+        "position": "11.6",
+        "query": "virtual receptionist software comparison"
+      },
+      "severity": "info",
+      "source": "search_console",
+      "title": "Create SEO content for 'virtual receptionist software comparison'"
+    },
+    {
+      "detail": "Search demand with improvable position or CTR.",
+      "kind": "seo_opportunity",
+      "payload": {
+        "clicks": 39,
+        "impressions": 1450,
+        "position": "9.4",
+        "query": "missed call text back automation"
+      },
+      "severity": "info",
+      "source": "search_console",
+      "title": "Create SEO content for 'missed call text back automation'"
+    },
+    {
+      "detail": "Search demand with improvable position or CTR.",
+      "kind": "seo_opportunity",
+      "payload": {
+        "clicks": 21,
+        "impressions": 1110,
+        "position": "14.1",
+        "query": "after hours call answering service"
+      },
+      "severity": "info",
+      "source": "search_console",
+      "title": "Create SEO content for 'after hours call answering service'"
+    },
+    {
+      "detail": "Search demand with improvable position or CTR.",
+      "kind": "seo_opportunity",
+      "payload": {
+        "clicks": 18,
+        "impressions": 870,
+        "position": "7.8",
+        "query": "best business voicemail to text"
+      },
+      "severity": "info",
+      "source": "search_console",
+      "title": "Create SEO content for 'best business voicemail to text'"
+    },
+    {
+      "detail": "Search demand with improvable position or CTR.",
+      "kind": "seo_opportunity",
+      "payload": {
+        "clicks": 12,
+        "impressions": 640,
+        "position": "12.9",
+        "query": "how to never miss a customer call"
+      },
+      "severity": "info",
+      "source": "search_console",
+      "title": "Create SEO content for 'how to never miss a customer call'"
+    },
+    {
+      "detail": "Search demand with improvable position or CTR.",
+      "kind": "seo_opportunity",
+      "payload": {
+        "clicks": 9,
+        "impressions": 520,
+        "position": "10.3",
+        "query": "small business phone automation tools"
+      },
+      "severity": "info",
+      "source": "search_console",
+      "title": "Create SEO content for 'small business phone automation tools'"
+    },
+    {
+      "detail": "Search demand with improvable position or CTR.",
+      "kind": "seo_opportunity",
+      "payload": {
+        "clicks": 31,
+        "impressions": 410,
+        "position": "6.1",
+        "query": "ai receptionist pricing"
+      },
+      "severity": "info",
+      "source": "search_console",
+      "title": "Create SEO content for 'ai receptionist pricing'"
+    },
+    {
+      "detail": "Daily ad spend exceeded max_daily_ad_spend $100.00 on 5 day(s).",
+      "kind": "ad_spend_guardrail",
+      "payload": {
+        "max_daily_ad_spend": 100.0,
+        "over_cap_days": [
+          118.0,
+          141.0,
+          132.0,
+          109.0,
+          126.0
+        ]
+      },
+      "severity": "alert",
+      "source": "facebook_ads",
+      "title": "Ad spend cap exceeded"
+    },
+    {
+      "detail": "ROAS 4.00 is above scale threshold 3.00.",
+      "kind": "ad_recommendation",
+      "payload": {
+        "item": {
+          "campaign_name": "PingDesk - Prospecting - Broad",
+          "clicks": 1490,
+          "id": "1000000000000001",
+          "revenue": 1680.0,
+          "roas": 4.0,
+          "spend_raw": 420.0
+        },
+        "recommendation": "scale",
+        "roas": 4.0
+      },
+      "severity": "warning",
+      "source": "facebook_ads",
+      "title": "Scale candidate: PingDesk - Prospecting - Broad"
+    },
+    {
+      "detail": "ROAS 3.50 is above scale threshold 3.00.",
+      "kind": "ad_recommendation",
+      "payload": {
+        "item": {
+          "campaign_name": "PingDesk - Retargeting - Site Visitors",
+          "clicks": 980,
+          "id": "1000000000000002",
+          "revenue": 1085.0,
+          "roas": 3.5,
+          "spend_raw": 310.0
+        },
+        "recommendation": "scale",
+        "roas": 3.5
+      },
+      "severity": "warning",
+      "source": "facebook_ads",
+      "title": "Scale candidate: PingDesk - Retargeting - Site Visitors"
+    },
+    {
+      "detail": "ROAS 0.70 is below pause threshold 1.00.",
+      "kind": "ad_recommendation",
+      "payload": {
+        "item": {
+          "campaign_name": "PingDesk - Cold - Interest Stack",
+          "clicks": 710,
+          "id": "1000000000000003",
+          "revenue": 126.0,
+          "roas": 0.7,
+          "spend_raw": 180.0
+        },
+        "recommendation": "pause",
+        "roas": 0.7
+      },
+      "severity": "warning",
+      "source": "facebook_ads",
+      "title": "Pause candidate: PingDesk - Cold - Interest Stack"
+    },
+    {
+      "detail": "active_users dropped 33.5% versus the prior window.",
+      "kind": "traffic_anomaly",
+      "payload": {
+        "current": 4120,
+        "drop_pct": 33.55,
+        "metric": "active_users",
+        "prior": 6200
+      },
+      "severity": "alert",
+      "source": "google_analytics",
+      "title": "Traffic drop: active_users"
+    },
+    {
+      "detail": "sessions dropped 31.1% versus the prior window.",
+      "kind": "traffic_anomaly",
+      "payload": {
+        "current": 5640,
+        "drop_pct": 31.14,
+        "metric": "sessions",
+        "prior": 8190
+      },
+      "severity": "alert",
+      "source": "google_analytics",
+      "title": "Traffic drop: sessions"
+    },
+    {
+      "detail": "page_views dropped 28.5% versus the prior window.",
+      "kind": "traffic_anomaly",
+      "payload": {
+        "current": 14380,
+        "drop_pct": 28.49,
+        "metric": "page_views",
+        "prior": 20110
+      },
+      "severity": "alert",
+      "source": "google_analytics",
+      "title": "Traffic drop: page_views"
+    },
+    {
+      "detail": "Leads dropped 48.9% versus the prior window.",
+      "kind": "lead_anomaly",
+      "payload": {
+        "current": 48,
+        "drop_pct": 48.94,
+        "prior": 94
+      },
+      "severity": "alert",
+      "source": "leads",
+      "title": "Lead volume drop"
+    }
+  ],
+  "windows": {
+    "current_end": "2026-06-01",
+    "current_start": "2026-05-26",
+    "prior_end": "2026-05-25",
+    "prior_start": "2026-05-19"
+  }
+}

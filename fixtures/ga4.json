@@ -1,0 +1,21 @@
+{
+  "_comment": "DEMO DATA — invented numbers for the fictional product 'PingDesk'. Example GA4 overview shape: current window vs prior window. Not real analytics.",
+  "current": {
+    "active_users": 4120,
+    "new_users": 2890,
+    "sessions": 5640,
+    "page_views": 14380,
+    "average_session_duration": 92.4,
+    "bounce_rate": 0.418,
+    "engagement_rate": 0.582
+  },
+  "prior": {
+    "active_users": 6200,
+    "new_users": 4310,
+    "sessions": 8190,
+    "page_views": 20110,
+    "average_session_duration": 101.7,
+    "bounce_rate": 0.391,
+    "engagement_rate": 0.609
+  }
+}

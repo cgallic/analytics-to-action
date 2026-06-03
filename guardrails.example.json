@@ -1,0 +1,33 @@
+{
+  "_comment": "Guardrail schema with safe defaults. Copy to guardrails.json and tune. See README for the auto-safe vs risky-gated signal classification.",
+
+  "max_daily_ad_spend": 100,
+  "max_auto_actions_per_day": 5,
+  "traffic_drop_alert_pct": 25,
+  "lead_drop_alert_pct": 25,
+  "ad_pause_roas_below": 1.0,
+  "ad_scale_roas_above": 3.0,
+  "auto_execute_ad_changes": false,
+
+  "_classification": {
+    "auto_safe": {
+      "seo_opportunity": "Append a content/SEO task to a backlog. Reversible, cheap, no spend. Auto-queued up to max_auto_actions_per_day, then overflow is gated."
+    },
+    "risky_gated": {
+      "ad_recommendation": "Scale/pause an ad set. Touches money. Always gated for human approval; never auto-executed while auto_execute_ad_changes is false.",
+      "ad_spend_guardrail": "Daily ad spend exceeded max_daily_ad_spend. Always gated/alerted.",
+      "traffic_anomaly": "Traffic dropped past traffic_drop_alert_pct. Always gated/alerted.",
+      "lead_anomaly": "Lead volume dropped past lead_drop_alert_pct. Always gated/alerted."
+    }
+  },
+
+  "_fields": {
+    "max_daily_ad_spend": "USD. If observed daily ad spend exceeds this, raise an ad_spend_guardrail alert.",
+    "max_auto_actions_per_day": "Cap on auto-queued safe actions (SEO tasks). Overflow is gated.",
+    "traffic_drop_alert_pct": "Percent drop in GA4 users/sessions/page_views vs prior window that triggers a traffic_anomaly alert.",
+    "lead_drop_alert_pct": "Percent drop in leads vs prior window that triggers a lead_anomaly alert.",
+    "ad_pause_roas_below": "ROAS below this flags an ad as a pause candidate (gated recommendation).",
+    "ad_scale_roas_above": "ROAS above this flags an ad as a scale candidate (gated recommendation).",
+    "auto_execute_ad_changes": "Master kill-switch. Must stay false unless you have wired a real, audited ad write API. The reference runner never writes to ad platforms."
+  }
+}
