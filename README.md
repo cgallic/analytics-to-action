@@ -135,3 +135,8 @@ All numbers in `fixtures/` and `examples/` are invented demo data for a fictiona
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+*Built and maintained by [Connor Gallic](https://pr.linkedin.com/in/cgallic) — connect on LinkedIn.*
